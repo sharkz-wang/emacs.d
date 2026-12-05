@@ -307,8 +307,7 @@
       (,monokai-256-class (:foreground ,monokai-256-background))))
 
    `(default
-      ((,monokai-class (:inherit ,monokai-pitch
-                                ;; :height 2.2
+      ((,monokai-class (;; :height 2.2
 				;; :slant italic
 				;; :foreground "#bdc8c4"))
 				:foreground "#E0E1E0"))
