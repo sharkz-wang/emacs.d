@@ -85,7 +85,7 @@
 (require 'init-kernel-dev)
 (provide 'init-aosp)
 (require 'init-external-share-menu)
-(require 'init-centaur-tabs)
+;; (require 'init-centaur-tabs)
 (require 'init-misc)
 ;; some advance language features
 (require 'init-claude-code)
