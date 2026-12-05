@@ -9,6 +9,7 @@
  ("cfrs" . "f3a21f237b2a54e6b9f8a420a9da42b4f0a63121")
  ("citre" . "300596a34b61b486530ce3759e8fb722d9534325")
  ("claude-code-ide.el" . "5f12e60c6d2d1802c8c1b7944bbdf935d5db1364")
+ ("clipetty" . "01b39044b9b65fa4ea7d3166f8b1ffab6f740362")
  ("company-fuzzy" . "536067f67281c5cc375bcc0ba1ce6e6a375e84a0")
  ("company-mode" . "1924eabfa7438974da0500e85fff5fb32c27282c")
  ("compat" . "2aee8353772745bb18db1ca63729a7f5ea572a74")

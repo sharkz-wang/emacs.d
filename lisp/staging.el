@@ -327,4 +327,16 @@
 (when (and tweak-enable-server (not (server-running-p)))
   (server-start))
 
+;; OSC 52 clipboard sharing for remote TTY sessions
+(require-package 'clipetty)
+(global-clipetty-mode 1)
+
+(defun --copy-buffer-abs-path ()
+  (interactive)
+  (let ((path (expand-file-name (or (buffer-file-name) default-directory))))
+    (kill-new path)
+    (message "Copied: %s" path)))
+
+(evil-global-set-key 'normal (kbd "SPC t p") '--copy-buffer-abs-path)
+
 (provide 'staging)
