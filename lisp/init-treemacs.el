@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require-package 'treemacs)
 
 (setq treemacs-width 35)

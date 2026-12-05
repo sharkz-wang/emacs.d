@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 
 ;; TODO: defcustom it
 (setq global-frame-font nil)

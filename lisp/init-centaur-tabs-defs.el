@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 
 (defun --centaur-tabs-switch-to-previous-group ()
     (interactive)

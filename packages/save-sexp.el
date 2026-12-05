@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;;; save-sexp.el --- save variables in files using setter forms like `setq'
 
 ;; Copyright (C) 2010-2013  Jonas Bernoulli

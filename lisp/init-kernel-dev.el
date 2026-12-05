@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (defcustom kernel-src-repo-dir ""
   "Kernel source repo directory path."
   :type 'string

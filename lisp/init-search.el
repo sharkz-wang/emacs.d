@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 'init-teleport)
 (require 'init-search-defs)
 

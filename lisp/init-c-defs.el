@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (defun c-insert-print ()
   (interactive)
     (expand-yasnippet-from-keyword "printf"))

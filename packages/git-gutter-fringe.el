@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;;; git-gutter-fringe.el --- Fringe version of git-gutter.el -*- lexical-binding: t; -*-
 
 ;; Copyright (C) 2014-2020 Syohei YOSHIDA and Neil Okamoto

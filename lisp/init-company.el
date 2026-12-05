@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require-package 'company)
 (require-package 'company-fuzzy)
 (require 'init-company-defs)

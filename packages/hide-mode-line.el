@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;;; hide-mode-line.el --- minor mode that hides/masks your modeline -*- lexical-binding: t; -*-
 ;;
 ;; Copyright (C) 2018 Henrik Lissner

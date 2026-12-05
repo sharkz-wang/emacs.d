@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 'init-python-defs)
 
 (add-hook 'python-mode-hook 'init-python-mode)

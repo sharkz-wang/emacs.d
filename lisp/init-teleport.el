@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (defvar teleport-action nil)
 (defvar teleport-map (make-sparse-keymap))
 

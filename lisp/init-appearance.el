@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (setq-default line-spacing 3)
 (setq show-trailing-whitespace t)
 (setq text-scale-mode-step 1.05)

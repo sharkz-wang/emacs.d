@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 'init-org-image-defs)
 
 (require-package 'hydra)

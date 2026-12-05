@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require-package 'helm)
 (require-package 'helm-ag)
 

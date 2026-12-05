@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 
 (defhydra hydra-org-mode-menu (:color pink :hint nil :exit t :idle 0.3)
   "

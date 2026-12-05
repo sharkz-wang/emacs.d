@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (defun helm-gtags-dwim-new-horizontal-split () (interactive)
 		   (split-window-below)
 		   (other-window 1)

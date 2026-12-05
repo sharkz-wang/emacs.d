@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; Set default splitting approach to vertical split
 (setq split-height-threshold nil)
 (setq split-width-threshold 0)

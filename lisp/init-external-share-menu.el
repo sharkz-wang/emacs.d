@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 'init-external-share-menu-defs)
 
 (defhydra external-share-menu (:color pink :hint nil :idle 0.3 :exit t)

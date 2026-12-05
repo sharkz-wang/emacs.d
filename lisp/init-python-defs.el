@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 'init-insert-snippets-defs)
 
 (defun python-insert-reminder-comment (keyword) (interactive)

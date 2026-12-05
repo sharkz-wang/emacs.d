@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require-package 'persp-mode)
 
 (persp-mode 1)

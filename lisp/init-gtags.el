@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require-package 'ggtags)
 (require-package 'helm-gtags)
 

@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 
 (defun flymake-pylint-init ()
       (let* ((temp-file (flymake-init-create-temp-buffer-copy

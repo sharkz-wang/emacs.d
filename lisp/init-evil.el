@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (setq evil-want-integration t)
 (setq evil-want-keybinding nil)
 

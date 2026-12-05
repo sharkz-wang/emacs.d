@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;;; test-c.el --- quickly test c code
 
 ;; Copyright (C) 2017 Aurélien Aptel <aurelien.aptel@gmail.com>

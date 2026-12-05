@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;;; org-pretty-table.el --- Replace org-table characters with box-drawing unicode glyphs.
 
 ;; Copyright (C) 2013 Matus Goljer

@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; for frame-wide zooming instead of buffer-wide
 (require 'zoom-frm)
 (require 'init-display-defs)

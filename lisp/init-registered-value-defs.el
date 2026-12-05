@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 
 (setq sample-list '())
 

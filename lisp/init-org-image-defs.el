@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 
 (defun --org-download-recenter-inserted-image ()
     (previous-line)

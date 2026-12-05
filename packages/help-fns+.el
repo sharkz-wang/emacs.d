@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;;; help-fns+.el --- Extensions to `help-fns.el'.
 ;;
 ;; Filename: help-fns+.el

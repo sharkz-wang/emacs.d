@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 
 (defun bootstrap-handler ()
   ;; imported from straigh.el github, 2024/01/??

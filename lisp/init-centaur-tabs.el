@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require-package 'centaur-tabs)
 (require 'init-centaur-tabs-defs)
 

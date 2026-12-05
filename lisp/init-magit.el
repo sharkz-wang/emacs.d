@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require-package 'magit)
 (require 'magit-log)
 (require-package 'git-timemachine)

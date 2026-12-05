@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 'dired)
 (require 'dired-x)
 (require-package 'dired+)

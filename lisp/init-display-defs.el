@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 'zoom-frm)
 
 (defun --reset-all-zoom ()

@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require-package 'hydra)
 
 (require 'init-org-image-menu)

@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 
 (evil-define-key 'normal org-agenda-mode-map "\\" 'org-agenda)
 (evil-define-key 'normal org-agenda-mode-map "r" 'org-agenda-redo)

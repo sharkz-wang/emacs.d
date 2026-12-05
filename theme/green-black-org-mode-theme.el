@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 
 (deftheme green-black-org-mode
   "Green/black toned Org-mode theme")

@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require-package 'compile)
 (require 'init-compile-defs)
 

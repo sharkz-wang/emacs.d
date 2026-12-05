@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 'init-python-advanced-defs)
 
 ;; Notes

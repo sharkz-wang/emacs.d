@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;;; hierarchy.el --- Library to create and display hierarchy structures  -*- lexical-binding: t; -*-
 
 ;; Copyright (C) 2017 Damien Cassou

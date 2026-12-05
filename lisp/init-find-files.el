@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require-package 'find-file-in-project)
 
 (setq ffip-use-rust-fd t)

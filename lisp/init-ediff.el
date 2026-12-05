@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 'ediff)
 
 (defun ediff-copy-ancestor-to-C ()

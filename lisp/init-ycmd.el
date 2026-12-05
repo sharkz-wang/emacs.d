@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; note: why choosed ycmd: subsequnce completion
 ;; minor drawback: a lot of garbage entries (e.g., macros)
 

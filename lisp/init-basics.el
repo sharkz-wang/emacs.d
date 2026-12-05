@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 'init-basics-defs)
 
 ;; skip welcome screen

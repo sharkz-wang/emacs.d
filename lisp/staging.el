@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; place experimental code here
 
 (evil-define-minor-mode-key 'normal

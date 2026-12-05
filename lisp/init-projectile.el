@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require-package 'projectile)
 (require-package 'helm-projectile)
 

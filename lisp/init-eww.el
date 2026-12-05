@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require-package 'eww)
 
 ;; use font-enabled layouts

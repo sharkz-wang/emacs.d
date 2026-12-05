@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 'init-org-capture-defs)
 ;; use faster github mirror instead of savannah one
 (straight-register-package '(org :type git :repo "https://github.com/bzg/org-mode" :depth 1))

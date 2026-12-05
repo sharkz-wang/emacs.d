@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require-package 'ivy)
 
 (add-hook 'ivy-mode-hook

@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 
 (defvar my-citre-peek-mode-map (make-sparse-keymap)
   "Keymap for `my-citre-peek-mode'.")

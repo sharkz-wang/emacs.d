@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 'init-magit-defs)
 
 (defun --copy-file-location ()

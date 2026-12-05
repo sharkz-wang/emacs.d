@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (defun file-lines-to-list (fname)
   (with-temp-buffer
     (insert-file-contents fname)

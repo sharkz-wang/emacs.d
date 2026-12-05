@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 
 ;; XXX: by default C-u+`magit-status' shows list of known repos with hard-coded `basename',
 ;;      which was difficult to interpret.
